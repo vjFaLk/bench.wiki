@@ -9,11 +9,8 @@
   * `--bench`               Update bench
   * `--requirements`        Update requirements
   * `--restart-supervisor`  restart supervisor processes after update
-  * `--auto`
-  * `--upgrade`
+  * `--upgrade` Does major upgrade (Eg. ERPNext 6 -> 7)
   * `--no-backup`			  Don't take a backup before update
-  * `--force`
-
 
 ###Config
 * `bench config` - Change bench configuration
@@ -65,8 +62,8 @@
   * `--app` App Name
   * `--doctype` DocType to run tests for
   * `--test` Specific Test
-  * `--module` ?
-  * `--profile` ?
+  * `--module` Run a particular module that has tests 
+  * `--profile` Runs a Python profiler on the test
 
 
 
