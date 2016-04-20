@@ -18,7 +18,7 @@
 ###Config
 * `bench config` - Change bench configuration
   * `auto_update [on/off]`                   Enable/Disable auto update for bench
-  * `dns_multitenant [on/off]`               Enable/Disable 
+  * `dns_multitenant [on/off]`               Enable/Disable DNS Multitenancy
   * `http_timeout [?]`                  Set http timeout
   * `restart_supervisor_on_update`  Enable/Disable auto restart of supervisor
   * `serve_default_site`            Configure nginx to serve the default site on
