@@ -1,7 +1,7 @@
 ### General Usage
 * `bench --help` - Show all commands and help
 * `bench [command] --help` - Show help for command
-* `bench --site [site-name] COMMAND` - Add `--site` where applies to specify site for command
+* `bench --site [site-name] COMMAND` - Specify site for command
 * `bench update` - Pulls changes for bench-repo and all apps, applies patches, builds JS and CSS, and then migrates.
   * `--pull`                Pull changes in all the apps in bench
   * `--patch`               Run migrations for all sites in the bench
@@ -14,8 +14,6 @@
   * `--no-backup`			  Don't take a backup before update
   * `--force`
 
-###Setup
-* `bench init [path]` - create sites, app, folder, get-app frappe, setup-auto-update, setup-backups
 
 ###Config
 * `bench config` - Change bench configuration
@@ -25,9 +23,21 @@
   * `restart_supervisor_on_update`  Enable/Disable auto restart of supervisor
   * `serve_default_site`            Configure nginx to serve the default site on
   * `update_bench_on_update`        Enable/Disable bench updates on running bench...
-* `bench setup nginx` - Regenrate nginx config
-* `bench setup-auto-update [on/off]` - check periodically for updates
-* `bench setup-backups off`
+* `bench setup` - Setup components
+  * `auto-update`  Add cronjob for bench auto update
+  * `backups    `  Add cronjob for bench backups
+  * `config     `  overwrite or make config.json
+  * `env        `  Setup virtualenv for bench
+  * `nginx      `  generate config for nginx
+  * `procfile   `  Setup Procfile for bench start
+  * `production `  setup bench for production
+  * `redis      `  generate config for redis cache
+  * `socketio   `  Setup node deps for socketio server
+  * `sudoers    `  Add commands to sudoers list for execution...
+  * `supervisor `  generate config for supervisor
+
+
+
 
 
 ###Development
