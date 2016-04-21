@@ -39,9 +39,9 @@
 
 
 ###Development
-* `bench new-app [appname]` Creates a new app 
+* `bench new-app [app-name]` Creates a new app 
 * `bench get-app [app-name] [repo-link]` - Downloads an app from an online repo and installs it
-* `bench install-app` Installs 
+* `bench install-app [app-name]` Installs 
 * `bench new-site [sitename]` - Creates a new site
   * `--db-name`                Database name
   * `--mariadb-root-username`  Root username for MariaDB
