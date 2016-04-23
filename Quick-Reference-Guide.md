@@ -42,6 +42,8 @@
 * `bench new-app [app-name]` Creates a new app 
 * `bench get-app [app-name] [repo-link]` - Downloads an app from an online git repository and installs it
 * `bench install-app [app-name]` Installs existing app
+* `bench remove-from-installed-apps [app-name]`
+* `bench uninstall-app [app-name]`
 * `bench new-site [sitename]` - Creates a new site
   * `--db-name`                Database name
   * `--mariadb-root-username`  Root username for MariaDB
